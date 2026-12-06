@@ -207,5 +207,16 @@ export const qrLinks: Record<string, QrLink> = {
   },
   "cobertura-leche-34": {
     targetPath: "/productos/cobertura-con-leche-34"
+  },
+
+  // ── Chocolate a la taza ───────────────────────────────────────────────────
+  "chocolate-taza": {
+    targetPath: "/productos/chocolate-a-la-taza"
+  },
+  "chocolate-a-la-taza": {
+    targetPath: "/productos/chocolate-a-la-taza"
+  },
+  "taza": {
+    targetPath: "/productos/chocolate-a-la-taza"
   }
 };

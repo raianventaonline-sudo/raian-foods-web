@@ -3676,6 +3676,84 @@ export const products: Product[] = [
           "Sí. La glicina RAIAN está fabricada por Shijiazhuang Shixing Amino Acid Co., Ltd. mediante síntesis química (sin ingredientes de origen animal). Tiene certificación Kosher y Halal, está libre de alérgenos, sin GMO, sin irradiación y libre de BSE/TSE. Cumple EP 9.0, USP, FCC y E640."
       }
     ]
+  },
+  {
+    slug: "chocolate-a-la-taza",
+    name: "Chocolate a la Taza en Polvo",
+    shortDescription:
+      "Preparado en polvo para chocolate a la taza, con cacao de alta calidad. Listo en minutos, textura espesa y sabor intenso. Formato 1 kg para un rendimiento excelente.",
+    description:
+      "Chocolate a la Taza en Polvo RAIAN, elaborado con cacao de calidad para conseguir una bebida espesa, cremosa y con sabor intenso a chocolate. Se disuelve fácilmente en leche caliente sin grumos y no necesita ningún aditivo extra: solo calentar, remover y disfrutar. El formato de 1 kg es perfecto tanto para uso doméstico intensivo como para hostelería y pequeña cafetería. Sin colorantes artificiales. Una forma cómoda y deliciosa de preparar el chocolate caliente clásico de toda la vida.",
+    category: "Chocolates y coberturas",
+    tags: ["Chocolate a la taza", "Cacao", "Bebida caliente", "Polvo", "1 kg", "Desayuno"],
+    dietFilters: [],
+    highlights: [
+      "Textura espesa y cremosa — como el chocolate de siempre",
+      "Se disuelve sin grumos en leche caliente",
+      "Formato 1 kg con gran rendimiento",
+      "Sin colorantes artificiales"
+    ],
+    mainImage: {
+      src: "/images/products/chocolate-a-la-taza-main.png",
+      alt: "Chocolate a la Taza en Polvo RAIAN 1 kg",
+      label: "Chocolate a la Taza · 1 kg",
+      available: false,
+      fit: "contain"
+    },
+    gallery: galleryFor("Chocolate a la taza"),
+    uses: [
+      "Chocolate a la taza clásico espeso.",
+      "Bebida caliente de desayuno o merienda.",
+      "Base para fondue de chocolate líquido.",
+      "Ingrediente en recetas de repostería que necesiten cacao líquido espeso.",
+      "Uso en hostelería y cafeterías."
+    ],
+    howToUse: [
+      "Calentar 200–250 ml de leche entera hasta que esté caliente (sin hervir).",
+      "Añadir 2–3 cucharadas soperas (40–60 g) de chocolate en polvo.",
+      "Remover con varillas o batidor hasta disolver completamente.",
+      "Ajustar la cantidad al gusto: más polvo para una textura más espesa, menos para una bebida más ligera.",
+      "Para conseguir la textura espesa tradicional, calentar a fuego medio removiendo continuamente durante 1–2 minutos hasta que espese."
+    ],
+    technicalSheet: technicalSheetFor("Chocolate a la Taza en Polvo", "Preparado en polvo para bebida de chocolate", "Cacao en polvo, azúcar, almidón de maíz"),
+    nutrition: nutritionPlaceholder,
+    allergens: "Puede contener trazas de leche, gluten, frutos secos y soja. Consultar etiqueta del producto.",
+    conservation: "Conservar en lugar seco y fresco, alejado de la humedad y de fuentes de calor. Mantener el envase bien cerrado tras cada uso.",
+    amazonUrl: "https://www.amazon.es/dp/B0HSK8299B",
+    amazonAsin: "B0HSK8299B",
+    amazonReviewUrl: "https://www.amazon.es/review/create-review/?asin=B0HSK8299B",
+    relatedSlugs: ["cacao-en-polvo-alcalino", "cobertura-negra", "cobertura-negro-70"],
+    recipeSlugs: [],
+    certifications: [
+      {
+        name: "Registro Sanitario de Empresa",
+        issuer: "España · Unión Europea",
+        certNumber: "ES 40.098583/V CE",
+        description:
+          "RAIAN está registrada como empresa alimentaria ante las autoridades sanitarias españolas y europeas. Número de establecimiento autorizado: ES 40.098583/V CE.",
+        badge: "sanitary"
+      }
+    ],
+    seoTitle: "Chocolate a la Taza en Polvo 1 kg | RAIAN Foods",
+    seoDescription:
+      "Chocolate a la taza en polvo RAIAN, 1 kg. Textura espesa, cremosa y sabor intenso a cacao. Se disuelve fácilmente en leche caliente. Sin colorantes artificiales.",
+    faqs: [
+      {
+        question: "¿Cuánto polvo se pone por taza?",
+        answer:
+          "Para una taza estándar de 200–250 ml, entre 2 y 3 cucharadas soperas (40–60 g). Ajusta al gusto: más cantidad si prefieres la textura bien espesa, menos si lo quieres más ligero."
+      },
+      {
+        question: "¿Se puede preparar con leche vegetal?",
+        answer:
+          "Sí. Funciona bien con leche de avena o leche de soja, que aportan cremosidad. Con leches más líquidas (arroz, almendra) la textura puede quedar algo más fina."
+      },
+      {
+        question: "¿Sirve para hacer fondue de chocolate?",
+        answer:
+          "Puede usarse como base para fondue líquido caliente, aunque para una fondue más intensa y con mayor porcentaje de cacao es mejor usar la cobertura en gotas fundida con un poco de nata."
+      }
+    ]
   }
 ];
 
