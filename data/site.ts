@@ -28,6 +28,7 @@ export const siteConfig = {
 
 export const navigation = [
   { label: "Inicio", href: "/" },
+  { label: "Tienda", href: "https://www.raianfoods.com" },
   { label: "Productos", href: "/productos" },
   { label: "Usos y recetas", href: "/recetas" },
   { label: "Guías", href: "/guias" },

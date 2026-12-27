@@ -1216,6 +1216,13 @@ const contextualTranslations = {
     fr: "La confiance se construit dans les détails.",
     de: "Vertrauen entsteht im Detail."
   },
+  "Tienda": {
+    va: "Botiga",
+    ca: "Botiga",
+    en: "Shop",
+    fr: "Boutique",
+    de: "Shop"
+  },
   "Contacto": {
     va: "Contacte",
     ca: "Contacte",
